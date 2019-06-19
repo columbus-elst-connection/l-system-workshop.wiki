@@ -13,6 +13,7 @@
 
 # Website
 * [Algorithmic Botany](http://algorithmicbotany.org/)
+* [C.G. Jennings on Lindenmayer systems](https://cgjennings.ca/articles/l-systems.html)
 
 # Books
 * [The Algorithmic Beauty of Plants](http://algorithmicbotany.org/papers/abop/abop.pdf)
